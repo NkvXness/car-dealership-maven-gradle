@@ -1,0 +1,6 @@
+com\dealership\models\Client.class
+com\dealership\models\Order.class
+com\dealership\services\CarService.class
+com\dealership\models\Car.class
+com\dealership\Main.class
+com\dealership\services\ClientService.class
