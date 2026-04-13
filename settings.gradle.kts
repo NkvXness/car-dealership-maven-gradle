@@ -11,4 +11,4 @@ plugins {
 }
 
 rootProject.name = "my-gradle-app"
-include("app")
+include("app", "module-core", "module-cli")
