@@ -1,0 +1,6 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+module-core,com.dealership.models,Client,100,27,6,0,18,10,13,4,10,4
+module-core,com.dealership.models,Car,129,30,8,0,25,11,19,3,15,3
+module-core,com.dealership.models,Order,134,0,6,0,32,0,17,0,14,0
+module-core,com.dealership.services,CarService,15,163,0,0,5,26,2,8,2,8
+module-core,com.dealership.services,ClientService,31,112,4,2,5,18,5,8,3,7

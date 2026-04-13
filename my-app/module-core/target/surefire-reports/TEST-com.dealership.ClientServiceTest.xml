@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.dealership.ClientServiceTest" time="0.001" tests="5" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.dealership.ClientServiceTest" time="0.111" tests="5" errors="0" skipped="0" failures="0">
   <properties>
     <property name="sun.desktop" value="windows"/>
     <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
@@ -18,7 +18,7 @@
     <property name="user.country" value="RU"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\msi\AppData\Local\Temp\surefire8666706866321138714\surefirebooter1857956055084289435.jar C:\Users\msi\AppData\Local\Temp\surefire8666706866321138714 2026-04-12T23-52-42_287-jvmRun1 surefire3968209796860010732tmp surefire_08239012664981355440tmp"/>
+    <property name="sun.java.command" value="C:\Users\msi\AppData\Local\Temp\surefire9001456503280942725\surefirebooter3997482129385336496.jar C:\Users\msi\AppData\Local\Temp\surefire9001456503280942725 2026-04-13T09-05-40_517-jvmRun1 surefire2073264101576428544tmp surefire_16183984381012004009tmp"/>
     <property name="surefire.test.class.path" value="E:\ГГТУ\6 семестр\Инструменты поддержки промышленной разработки программного обеспечения\lab2\my-app\module-core\target\test-classes;E:\ГГТУ\6 семестр\Инструменты поддержки промышленной разработки программного обеспечения\lab2\my-app\module-core\target\classes;C:\Users\msi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\msi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\msi"/>
@@ -31,7 +31,7 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
-    <property name="surefire.real.class.path" value="C:\Users\msi\AppData\Local\Temp\surefire8666706866321138714\surefirebooter1857956055084289435.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\msi\AppData\Local\Temp\surefire9001456503280942725\surefirebooter3997482129385336496.jar;C:\\Users\\msi\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.8\\org.jacoco.agent-0.8.8-runtime.jar"/>
     <property name="sun.boot.class.path" value="C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\resources.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\rt.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\sunrsasign.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\jsse.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\jce.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\charsets.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\lib\jfr.jar;C:\Program Files\Eclipse Adoptium\jdk-8.0.472.8-hotspot\jre\classes"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
@@ -61,9 +61,9 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="52.0"/>
   </properties>
-  <testcase name="testGetClientByIdNotFound" classname="com.dealership.ClientServiceTest" time="0"/>
+  <testcase name="testGetClientByIdNotFound" classname="com.dealership.ClientServiceTest" time="0.033"/>
   <testcase name="testGetClientById" classname="com.dealership.ClientServiceTest" time="0"/>
-  <testcase name="testFilterClientsByBudgetNoResults" classname="com.dealership.ClientServiceTest" time="0"/>
+  <testcase name="testFilterClientsByBudgetNoResults" classname="com.dealership.ClientServiceTest" time="0.004"/>
   <testcase name="testGetAllClientsNotEmpty" classname="com.dealership.ClientServiceTest" time="0"/>
   <testcase name="testFilterClientsByBudget" classname="com.dealership.ClientServiceTest" time="0"/>
 </testsuite>

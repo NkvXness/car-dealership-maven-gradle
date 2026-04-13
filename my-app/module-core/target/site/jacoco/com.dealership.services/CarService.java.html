@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CarService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">module-core</a> &gt; <a href="index.source.html" class="el_package">com.dealership.services</a> &gt; <span class="el_source">CarService.java</span></div><h1>CarService.java</h1><pre class="source lang-java linenums">package com.dealership.services;
+
+import com.dealership.models.Car;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.stream.Collectors;
+
+/**
+ * Сервис для работы с автомобилями
+ */
+public class CarService {
+    private List&lt;Car&gt; cars;
+
+<span class="fc" id="L14">    public CarService() {</span>
+<span class="fc" id="L15">        this.cars = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L16">        initializeCars();</span>
+<span class="fc" id="L17">    }</span>
+
+    /**
+     * Инициализация тестовых данных
+     */
+    private void initializeCars() {
+<span class="fc" id="L23">        cars.add(new Car(&quot;1&quot;, &quot;Toyota&quot;, &quot;Camry&quot;, 2023, 118000, &quot;Черный&quot;));</span>
+<span class="fc" id="L24">        cars.add(new Car(&quot;2&quot;, &quot;BMW&quot;, &quot;X5&quot;, 2023, 191000, &quot;Белый&quot;));</span>
+<span class="fc" id="L25">        cars.add(new Car(&quot;3&quot;, &quot;Mercedes&quot;, &quot;E-Class&quot;, 2022, 180000, &quot;Серебристый&quot;));</span>
+<span class="fc" id="L26">        cars.add(new Car(&quot;4&quot;, &quot;Toyota&quot;, &quot;RAV4&quot;, 2023, 111000, &quot;Синий&quot;));</span>
+<span class="fc" id="L27">        cars.add(new Car(&quot;5&quot;, &quot;Audi&quot;, &quot;A4&quot;, 2023, 138000, &quot;Черный&quot;));</span>
+<span class="fc" id="L28">        cars.add(new Car(&quot;6&quot;, &quot;BMW&quot;, &quot;3 Series&quot;, 2022, 142000, &quot;Белый&quot;));</span>
+<span class="fc" id="L29">        cars.add(new Car(&quot;7&quot;, &quot;Lada&quot;, &quot;Vesta&quot;, 2023, 70000, &quot;Красный&quot;));</span>
+<span class="fc" id="L30">        cars.add(new Car(&quot;8&quot;, &quot;Hyundai&quot;, &quot;Solaris&quot;, 2023, 86000, &quot;Серый&quot;));</span>
+<span class="fc" id="L31">    }</span>
+
+    /**
+     * Поиск автомобилей по марке
+     * @param brand марка автомобиля
+     * @return список найденных автомобилей
+     */
+    public List&lt;Car&gt; findCarsByBrand(String brand) {
+<span class="fc" id="L39">        return cars.stream()</span>
+<span class="fc" id="L40">                .filter(car -&gt; car.getBrand().equalsIgnoreCase(brand))</span>
+<span class="fc" id="L41">                .collect(Collectors.toList());</span>
+    }
+
+    /**
+     * Получить все автомобили
+     * @return список всех автомобилей
+     */
+    public List&lt;Car&gt; getAllCars() {
+<span class="fc" id="L49">        return new ArrayList&lt;&gt;(cars);</span>
+    }
+
+    /**
+     * Получить доступные автомобили
+     * @return список доступных автомобилей
+     */
+    public List&lt;Car&gt; getAvailableCars() {
+<span class="nc" id="L57">        return cars.stream()</span>
+<span class="nc" id="L58">                .filter(Car::isAvailable)</span>
+<span class="nc" id="L59">                .collect(Collectors.toList());</span>
+    }
+
+    /**
+     * Добавить автомобиль
+     * @param car автомобиль для добавления
+     */
+    public void addCar(Car car) {
+<span class="nc" id="L67">        cars.add(car);</span>
+<span class="nc" id="L68">    }</span>
+
+    /**
+     * Получить автомобиль по ID
+     * @param id идентификатор автомобиля
+     * @return автомобиль или null
+     */
+    public Car getCarById(String id) {
+<span class="fc" id="L76">        return cars.stream()</span>
+<span class="fc" id="L77">                .filter(car -&gt; car.getId().equals(id))</span>
+<span class="fc" id="L78">                .findFirst()</span>
+<span class="fc" id="L79">                .orElse(null);</span>
+    }
+
+    /**
+     * Получить все уникальные марки
+     * @return список марок
+     */
+    public List&lt;String&gt; getAllBrands() {
+<span class="fc" id="L87">        return cars.stream()</span>
+<span class="fc" id="L88">                .map(Car::getBrand)</span>
+<span class="fc" id="L89">                .distinct()</span>
+<span class="fc" id="L90">                .sorted()</span>
+<span class="fc" id="L91">                .collect(Collectors.toList());</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>
