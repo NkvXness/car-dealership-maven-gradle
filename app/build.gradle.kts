@@ -16,11 +16,8 @@ repositories {
 }
 
 dependencies {
-    // Use JUnit test framework.
-    testImplementation(libs.junit)
-
-    // This dependency is used by the application.
-    implementation(libs.guava)
+    implementation("org.fusesource.jansi:jansi:2.4.2")
+    testImplementation("junit:junit:4.13.2")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
@@ -31,6 +28,22 @@ java {
 }
 
 application {
-    // Define the main class for the application.
-    mainClass = "org.example.App"
+    mainClass = "com.dealership.Main"
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.encoding = "UTF-8"
+}
+
+tasks.test {
+    useJUnit()
+
+    testLogging {
+        events("passed", "failed", "skipped")
+    }
+}
+
+tasks.named<JavaExec>("run") {
+    standardInput = System.`in`
+    jvmArgs("-Dfile.encoding=UTF-8")
 }
