@@ -47,3 +47,12 @@ tasks.named<JavaExec>("run") {
     standardInput = System.`in`
     jvmArgs("-Dfile.encoding=UTF-8")
 }
+
+tasks.register("my-task") {
+    doLast {
+        println("=============================")
+        println("  Автосалон - custom task!")
+        println("  Built with Gradle + Kotlin DSL")
+        println("=============================")
+    }
+}
